@@ -20,7 +20,7 @@ Padrões que valem para todos os labs:
 
 | # | Lab | Conceito testado | Serviços | Status | Custo real |
 |---|---|---|---|---|---|
-| 01 | [Agente Strands com AgentCore Browser](https://github.com/marciozampiron/aws-lab-01-agentcore-browser-crawler) | Agente no AgentCore Runtime navegando com o AgentCore Browser; crawler também como MCP | AgentCore Browser, AgentCore Runtime, Bedrock (Nova 2 Lite), S3, Cognito, ECR | em-andamento | ~US$ 0,08 medido (Cost Explorer pendente) |
+| 01 | [Agente Strands com AgentCore Browser](https://github.com/marciozampiron/aws-lab-01-agentcore-browser-crawler) | Agente no AgentCore Runtime navegando com o AgentCore Browser; crawler também como MCP | AgentCore Browser, AgentCore Runtime, Bedrock (Nova 2 Lite), S3, Cognito, ECR | em-andamento | Pendente (estimativa de uso: ~US$ 0,12 em 2026-12-14) |
 
 Status possíveis: `planejado`, `em-andamento`, `concluido`, `arquivado`.
 
